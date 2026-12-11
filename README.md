@@ -45,59 +45,60 @@ assisting cyber security experts
 29. [Open Source Text Editors](https://github.com/collections/text-editors) - some amazingly awesome open source editors.
 30. [carbon.now.sh](https://carbon.now.sh/) - Create and share beautiful images of your source code. Start typing or drop a file into the text area to get started.
 31. [codepen.io](https://codepen.io/) - It is an amazing web-based ide, explicitly for front-end web dev (html,css and js), they have regular challenges to help sharpen you skills in this field
-32. [A Soft Murmur](https://asoftmurmur.com/) - It is an online background noise generator designed to help you relax, focus, and tune out unpleasant sounds from your environment.
-33. [BugMeNot](https://bugmenot.com/) - Enter a website below to see if the bugmenot community has shared any logins for it...
-34. [Custom Discord Rich Presence Manager](https://github.com/maximmax42/Discord-CustomRP) - Simple custom Rich Presence manager (Playing status) for Discord.
-35. [screenshotmachine](https://www.screenshotmachine.com/) -  Take website screenshot (with screenshot API)
-36. [Anonymousemail.me](https://anonymousemail.me/) - Send anonymous email with attachments
-37. [Reverse Shell Generator](https://www.revshells.com/) - Online Reverse Shell Generator
-38. [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - The primary goal of Malpedia is to provide a resource for rapid identification and actionable context when investigating malware.
-39. [Website Downloader](https://www6.waybackmachinedownloader.com/website-downloader-online/) - Clone/Copy/Download whole website
-40. [What CMS](https://whatcms.org/) -Detect What CMS Is This Site Using?
-41. [Cleanup.pictures](https://cleanup.pictures/) - Remove any object, people, text or defects from your pictures
-42. [BuiltWith](https://builtwith.com/) - Find out what websites are Built With
-43. [100L5](https://10015.io/) - All Online Tools in “One Box”
-44. [vocalremover](https://vocalremover.org/) - Separate voice from music out of a song free with powerful AI algorithms
-45. [Checksub](https://download.checksub.com/) - Download and Edit subtitles from Youtube videos
-46. [Devdocs](https://devdocs.io/) - DevDocs combines multiple API documentations in a fast, organized, and searchable interface.
-47. [Profile Pic Maker](https://pfpmaker.com/) - Create an awesome profile picture for free
-48. [Neverinstall](https://neverinstall.com/en-IN) - The fastest way to run desktop apps A powerful platform for accessing desktop applications through the browser. Say goodbye to slow and laggy machines.
-49. [Peppertype](https://www.peppercontent.io/peppertype-ai/) - Your Virtual Content Assistant Generate better content copies in seconds with the power of Artificial Intelligence.
-50. [NoCodeAPI](https://nocodeapi.com/marketplace/) - More than 40+ third-party applications to connect without code and power-up your tools & Software.
-51. [PDF Drive](https://www.pdfdrive.com/) - A search engine for PDF files. As of today, they have 76,449,481 eBooks for you to download for free.
-52. [Jitter](https://jitter.video/) - Creating rich animations is as easy as building animations.
-53. [hacksPlaining](https://www.hacksplaining.com/) - security training for developers
-54. [Audioalter](https://audioalter.com/) - Your online audio toolkit. A collection of easy-to-use web tools for all your audio files
-55. [Diffchecker](https://www.diffchecker.com/) - It will compare text to find the difference between two text files. Just paste your files and click Find Difference
-56. [The ALgorithms](https://the-algorithms.com/) - Welcome to GitHub's largest open-source algorithm library
-57. [TrackerControl](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) - It allows users to monitor and control the widespread, ongoing, hidden data collection in mobile apps about user behaviour ('tracking').
-58. [Honeypot Or Not?](https://honeyscore.shodan.io/) - Enter an IP to check whether it is a honeypot or a real control system.
-59. [AutoDraw](https://www.autodraw.com/) - Fast drawing for everyone. AutoDraw pairs machine learning with drawings from talented artists to help you draw stuff fast.
-60. [Ray.so](https://ray.so/) - Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.
-61. [Temporary URL](https://www.temporary-url.com/) - Create temporary links (and QR codes !) that expire when you want to.
-62. [Privacy Tools](https://www.privacytools.io/) - It provides services, tools and knowledge to protect your privacy against global mass surveillance.
-63. [Wordtune](https://www.wordtune.com/) - It helps you rephrase your sentences to say exactly what you mean through clear, compelling, and authentic writing.
-64. [Web Formatter](https://webformatter.com/) - Format your HTML, XML, CSS, JavaScript, PHP and JSON code in a few easy steps.
-65. [HTML email](https://htmlemail.io/inline/) - Built for email developers, designers and marketers. Use our HTML editor to inline your CSS and send test HTML emails to your inbox.
-66. [12ft](https://12ft.io/) - Helps in bypassing paywalls of many websites for reading articles.
-67. [Toffeeshare](https://toffeeshare.com/) -  Share files privately and fast, without size limit with ToffeeShare. Share your files privately, fast and without registration. Peer to peer. End to end encrypted. No file size limit.
-68. [MetaData 2 Go](https://www.metadata2go.com/) - This online metadata viewer will show you all hidden metadata info.
-69. [ViMusic](https://github.com/vfsfitvnm/ViMusic) - An Android application for streaming music from YouTube Music. no-ads/free
-70. [Blackbox AI](https://www.useblackbox.io/search) - Turn any Question into {Code}.
-71. [Magic eraser](https://magicstudio.com/magiceraser/) - Use AI to remove unwanted things from images in seconds.
-72. [Unscreen](https://www.unscreen.com/) - Remove the background of any video.
-73. [WatermarkRemover](https://www.watermarkremover.io/) - Remove watermarks from your images using our AI technology.
-74. [LostMyPass.com](https://www.lostmypass.com/) - It is the fastest and easy-to-use cloud-based password recovery service. We recover lost passwords for PDF and MS Office documents, as well as RAR, Zip, 7z archives, and other file types.
-75. [Aperi Solve](https://www.aperisolve.com/) - It an online platform which performs layer analysis on image. The platform also uses zsteg, steghide, outguess, exiftool, binwalk, foremost and strings for deeper steganography analysis. The platform supports the following images format: .png, .jpg, .gif, .bmp, .jpeg, .jfif, .jpe, .tiff...
-76. [Google Public DNS](https://dns.google/) - You can easily query google DNS with ip/domain.
-77. [Free Meta Tag Generator](https://www.seoptimer.com/meta-tag-generator) - The meta tag generator will create description, keyword and other important meta tags for you with provided content.
-78. [Free Proxy List](https://free-proxy-list.net/) - Free proxies that are just checked and updated every 10 minutes
-79. [Wormhole](https://wormhole.app/) - It lets you share files with end-to-end encryption and a link that automatically expires.
-80. [Exif Info](https://exifinfo.org/) - Online tool to analyze and display the meta-data in images and other media files.
-81. [SearchCode](https://searchcode.com/) - It is a free source code search engine. Code snippets and open source (free software) repositories are indexed and searchable.
-82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
-83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
-84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+32. [Visabildio](https://visabildio.de) - AI-powered biometric passport, national ID, and visa photo editor & free compliance checker (50+ countries, 300 DPI, GDPR-compliant).
+33. [A Soft Murmur](https://asoftmurmur.com/) - It is an online background noise generator designed to help you relax, focus, and tune out unpleasant sounds from your environment.
+34. [BugMeNot](https://bugmenot.com/) - Enter a website below to see if the bugmenot community has shared any logins for it...
+35. [Custom Discord Rich Presence Manager](https://github.com/maximmax42/Discord-CustomRP) - Simple custom Rich Presence manager (Playing status) for Discord.
+36. [screenshotmachine](https://www.screenshotmachine.com/) -  Take website screenshot (with screenshot API)
+37. [Anonymousemail.me](https://anonymousemail.me/) - Send anonymous email with attachments
+38. [Reverse Shell Generator](https://www.revshells.com/) - Online Reverse Shell Generator
+39. [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - The primary goal of Malpedia is to provide a resource for rapid identification and actionable context when investigating malware.
+40. [Website Downloader](https://www6.waybackmachinedownloader.com/website-downloader-online/) - Clone/Copy/Download whole website
+41. [What CMS](https://whatcms.org/) -Detect What CMS Is This Site Using?
+42. [Cleanup.pictures](https://cleanup.pictures/) - Remove any object, people, text or defects from your pictures
+43. [BuiltWith](https://builtwith.com/) - Find out what websites are Built With
+44. [100L5](https://10015.io/) - All Online Tools in “One Box”
+45. [vocalremover](https://vocalremover.org/) - Separate voice from music out of a song free with powerful AI algorithms
+46. [Checksub](https://download.checksub.com/) - Download and Edit subtitles from Youtube videos
+47. [Devdocs](https://devdocs.io/) - DevDocs combines multiple API documentations in a fast, organized, and searchable interface.
+48. [Profile Pic Maker](https://pfpmaker.com/) - Create an awesome profile picture for free
+49. [Neverinstall](https://neverinstall.com/en-IN) - The fastest way to run desktop apps A powerful platform for accessing desktop applications through the browser. Say goodbye to slow and laggy machines.
+50. [Peppertype](https://www.peppercontent.io/peppertype-ai/) - Your Virtual Content Assistant Generate better content copies in seconds with the power of Artificial Intelligence.
+51. [NoCodeAPI](https://nocodeapi.com/marketplace/) - More than 40+ third-party applications to connect without code and power-up your tools & Software.
+52. [PDF Drive](https://www.pdfdrive.com/) - A search engine for PDF files. As of today, they have 76,449,481 eBooks for you to download for free.
+53. [Jitter](https://jitter.video/) - Creating rich animations is as easy as building animations.
+54. [hacksPlaining](https://www.hacksplaining.com/) - security training for developers
+55. [Audioalter](https://audioalter.com/) - Your online audio toolkit. A collection of easy-to-use web tools for all your audio files
+56. [Diffchecker](https://www.diffchecker.com/) - It will compare text to find the difference between two text files. Just paste your files and click Find Difference
+57. [The ALgorithms](https://the-algorithms.com/) - Welcome to GitHub's largest open-source algorithm library
+58. [TrackerControl](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) - It allows users to monitor and control the widespread, ongoing, hidden data collection in mobile apps about user behaviour ('tracking').
+59. [Honeypot Or Not?](https://honeyscore.shodan.io/) - Enter an IP to check whether it is a honeypot or a real control system.
+60. [AutoDraw](https://www.autodraw.com/) - Fast drawing for everyone. AutoDraw pairs machine learning with drawings from talented artists to help you draw stuff fast.
+61. [Ray.so](https://ray.so/) - Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.
+62. [Temporary URL](https://www.temporary-url.com/) - Create temporary links (and QR codes !) that expire when you want to.
+63. [Privacy Tools](https://www.privacytools.io/) - It provides services, tools and knowledge to protect your privacy against global mass surveillance.
+64. [Wordtune](https://www.wordtune.com/) - It helps you rephrase your sentences to say exactly what you mean through clear, compelling, and authentic writing.
+65. [Web Formatter](https://webformatter.com/) - Format your HTML, XML, CSS, JavaScript, PHP and JSON code in a few easy steps.
+66. [HTML email](https://htmlemail.io/inline/) - Built for email developers, designers and marketers. Use our HTML editor to inline your CSS and send test HTML emails to your inbox.
+67. [12ft](https://12ft.io/) - Helps in bypassing paywalls of many websites for reading articles.
+68. [Toffeeshare](https://toffeeshare.com/) -  Share files privately and fast, without size limit with ToffeeShare. Share your files privately, fast and without registration. Peer to peer. End to end encrypted. No file size limit.
+69. [MetaData 2 Go](https://www.metadata2go.com/) - This online metadata viewer will show you all hidden metadata info.
+70. [ViMusic](https://github.com/vfsfitvnm/ViMusic) - An Android application for streaming music from YouTube Music. no-ads/free
+71. [Blackbox AI](https://www.useblackbox.io/search) - Turn any Question into {Code}.
+72. [Magic eraser](https://magicstudio.com/magiceraser/) - Use AI to remove unwanted things from images in seconds.
+73. [Unscreen](https://www.unscreen.com/) - Remove the background of any video.
+74. [WatermarkRemover](https://www.watermarkremover.io/) - Remove watermarks from your images using our AI technology.
+75. [LostMyPass.com](https://www.lostmypass.com/) - It is the fastest and easy-to-use cloud-based password recovery service. We recover lost passwords for PDF and MS Office documents, as well as RAR, Zip, 7z archives, and other file types.
+76. [Aperi Solve](https://www.aperisolve.com/) - It an online platform which performs layer analysis on image. The platform also uses zsteg, steghide, outguess, exiftool, binwalk, foremost and strings for deeper steganography analysis. The platform supports the following images format: .png, .jpg, .gif, .bmp, .jpeg, .jfif, .jpe, .tiff...
+77. [Google Public DNS](https://dns.google/) - You can easily query google DNS with ip/domain.
+78. [Free Meta Tag Generator](https://www.seoptimer.com/meta-tag-generator) - The meta tag generator will create description, keyword and other important meta tags for you with provided content.
+79. [Free Proxy List](https://free-proxy-list.net/) - Free proxies that are just checked and updated every 10 minutes
+80. [Wormhole](https://wormhole.app/) - It lets you share files with end-to-end encryption and a link that automatically expires.
+81. [Exif Info](https://exifinfo.org/) - Online tool to analyze and display the meta-data in images and other media files.
+82. [SearchCode](https://searchcode.com/) - It is a free source code search engine. Code snippets and open source (free software) repositories are indexed and searchable.
+83. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
+84. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
+85. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
 
   **Many more will be added soon.**
 

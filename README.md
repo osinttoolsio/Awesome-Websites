@@ -98,6 +98,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+85. [Qiayan Tools](https://tools.qiayanai.com/) - Free browser-based toolbox with 846+ tools for PDF, images, video, subtitles, CSV, calculators and developer tasks. No signup; files stay in the browser.
 
   **Many more will be added soon.**
 

@@ -98,6 +98,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+85. [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly audio pitch, musical key, 432 Hz, and BPM changer with zero uploads and local WAV/MP3 export.
 
   **Many more will be added soon.**
 

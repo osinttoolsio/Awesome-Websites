@@ -98,7 +98,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
-85. [Health Vietnam](https://healthvietnam.com/en/tools) - Free client-side WHO Asia-Pacific clinical and nutrition calculators (BMI, HbA1c, eGFR, FIB-4, macros), 15-language health directory, OpenAPI 3.1 spec, and zero-auth MCP server (`https://healthvietnam.com/mcp`); educational reference only.
+85. [Health Vietnam](https://healthvietnam.com/en/tools) - 60 free client-side clinical and nutrition calculators (WHO Asia-Pacific BMI, AHA PREVENT 2024, HbA1c, CKD-EPI 2021 eGFR, FIB-4), 52 evidence-based health quizzes with public methodology guides, 15-language health directory, OpenAPI 3.1 spec, and 12-tool zero-auth MCP server (`https://healthvietnam.com/mcp`); educational reference only.
 
   **Many more will be added soon.**
 

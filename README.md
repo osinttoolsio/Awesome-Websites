@@ -99,6 +99,7 @@ assisting cyber security experts
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
 
+85. [HackerMe](https://hackerme.ai/) - External website security scanner with a free tier that explains findings and fixes in plain language.
   **Many more will be added soon.**
 
 

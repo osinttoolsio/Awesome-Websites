@@ -99,6 +99,8 @@ assisting cyber security experts
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
 
+  85. [KaomojiCopy](https://kaomojicopy.org/) - Free, zero-cookie web library for copying 1,782 verified Japanese kaomoji, Unicode symbols, text dividers, and invisible blank characters in one tap.
+
   **Many more will be added soon.**
 
 

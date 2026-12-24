@@ -98,6 +98,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+85. [Turkey Size Calculator](https://z-ax.com/portioncalc/turkey-per-person-calculator/) - Free calculator that tells you how big a turkey to buy for your number of guests, in pounds and kilos, with bone-in and boneless figures.
 
   **Many more will be added soon.**
 

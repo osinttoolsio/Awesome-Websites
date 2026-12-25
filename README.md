@@ -99,6 +99,8 @@ assisting cyber security experts
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
 
+85. [Is It Worth Buying](https://isitworthbuying.org/) - Independent D2C product verdicts and a free browser-local True Cost Calculator comparing checkout upsells, return-shipping risk, and 3-year ownership costs against retail alternatives.
+
   **Many more will be added soon.**
 
 

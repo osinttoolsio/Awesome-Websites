@@ -98,6 +98,7 @@ assisting cyber security experts
 82. [Cutour.Pro](https://www.cutout.pro/) - AI-powered automated visual design platform
 83. [TinyWoW](https://tinywow.com/tools) - Free Tools to Make Everything Simple
 84. [TEXT-TO-SQL](https://www.text2sql.ai/) -  Translate plain English to SQL with AI for free! Build complex SQL queries from your prompts fast!
+85. [LobbyClip](https://www.lobbyclip.com/) - Turn two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 
   **Many more will be added soon.**
 
